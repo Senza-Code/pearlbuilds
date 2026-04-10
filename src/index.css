@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #002147;
+  --color-navy-light: #003166;
+  --color-gold: #B9A04F;
+  --color-gold-light: #D4BC72;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
